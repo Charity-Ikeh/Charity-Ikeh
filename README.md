@@ -1,16 +1,27 @@
-## Hi there 👋
-
-<!--
-**Charity-Ikeh/Charity-Ikeh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Charity Ikeh Portfolio
+View My Portfolio
+A personal portfolio showing how I check, clean, document and govern data so people can trust it.
+---
+About
+I come from a background in banking and customer service, where my daily work was making sure customer records were complete, accurate and compliant. I verified identity documents, completed KYC checks and corrected customer records before anyone relied on them.
+I have since trained in business analysis, data analysis and data governance, and I am studying for a Master of Business Analytics and Artificial Intelligence (MBAI) at Ontario Tech University, with a focus on AI governance.
+Core strengths include:
+Data Quality: data validation, data cleaning, data quality rules, record matching
+Data Governance: metadata management, business glossary, data lineage, MDM principles (Microsoft Purview)
+Analytics: SQL, Python (Pandas), Excel, Power BI, Snowflake
+Business Analysis: requirements gathering, user stories, process mapping, gap analysis, BRD
+---
+Projects
+Project	Type	Tools
+Banking Operations Analytics	Data Quality and Audit	SQL, Python, Excel
+Microsoft Purview Governance Project	Data Governance	Microsoft Purview
+E-commerce BI Analytics	Business Intelligence	SQL, SQLite, Python, Power BI
+Snowflake Data Warehouse Project	Data Warehousing	SQL, Snowflake
+---
+Tech Stack
+`SQL` · `Python` · `Pandas` · `Excel` · `Power BI` · `Snowflake` · `SQLite` · `Microsoft Purview` · `Jupyter Notebook`
+---
+Contact
+Email: charityamaka14@gmail.com
+LinkedIn: linkedin.com/in/charity-ikeh
+Location: Ontario, Canada
