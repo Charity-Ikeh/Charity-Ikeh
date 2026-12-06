@@ -29,6 +29,15 @@ Core strengths include:
 | [Snowflake Data Warehouse Project](https://github.com/Charity-Ikeh/snowflake-data-warehouse-project) | Data Warehousing | SQL, Snowflake |
 
 
+## Training and Certificates
+
+- **Data Governance Training:** Berkeley Data Strategists
+- **Data Analytics Training:** Firstchecker
+- **Business Analysis Training:** Tiege Consult
+- **Ask Questions to Make Data-Driven Decisions:** Google, through Coursera ([verify](https://coursera.org/verify/PD1AU04HVS7L))
+- **Foundations: Data, Data, Everywhere:** Google, through Coursera ([verify](https://coursera.org/verify/FBK86XRIPFRD))
+
+
 ## Tech Stack
 
 `SQL` · `Python` · `Pandas` · `Excel` · `Power BI` · `Snowflake` · `SQLite` · `Microsoft Purview` · `Jupyter Notebook`
@@ -37,5 +46,5 @@ Core strengths include:
 ## Contact
 
 - **Email:** [charityamaka14@gmail.com](mailto:charityamaka14@gmail.com)
-- **LinkedIn:** [linkedin.com/in/charity-ikeh](https://www.linkedin.com/in/charity-ikeh)
+- **LinkedIn:** [linkedin.com/in/charityikeh](https://www.linkedin.com/in/charityikeh)
 - **Location:** Ontario, Canada
