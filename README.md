@@ -1,4 +1,4 @@
-# Charity (Uzoamaka) Ikeh Portfolio
+# Charity Ikeh Portfolio
 
 [View My Portfolio](https://charity-ikeh.github.io)
 
